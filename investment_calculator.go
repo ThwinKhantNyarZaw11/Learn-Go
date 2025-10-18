@@ -5,7 +5,7 @@ import (
 	"math"
 )
 
-func main() {
+func Investment() {
 	const inflationRate = 2.5
 	var investmentAmount float64
 	var expectedReturnRate float64
